@@ -10,6 +10,6 @@ vec4 frag(vec2 pos, vec2 uv, vec4 color, sampler2D tex) {
     const vec3 overlay = vec3(27, 20, 70);
     float opacity = 0.3;
     vec3 shade = blendOverlay(pixel.rbg, overlay);
-    vec3 color = mix(pixel.rbg, shade, opacity);
+    vec3 colored = mix(pixel.rbg, shade, opacity);
     return pixel;
 }
