@@ -32,6 +32,9 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "9") {
        pico.use(kap.shader("9"));
     }
+    if (e.key === "r") {
+        pico.unuse("shader");
+    }
 });
 
 document.addEventListener("keydown", (e) => {
