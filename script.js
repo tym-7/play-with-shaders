@@ -18,9 +18,9 @@ kap.loadSprite("pico", "pico.png");
 kap.loadShaderURL("8", null, "shaders/8.frag");
 kap.loadShaderURL("9", null, "shaders/9.frag");
 
-
+let pico = null;
 kap.onLoad(() => {
-  const pico = kap.add([
+   pico = kap.add([
     kap.sprite("pico"),
     kap.pos (800, 550),
     kap.fixed(),
