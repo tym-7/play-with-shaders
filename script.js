@@ -20,16 +20,6 @@ kap.loadShaderURL("9", null, "shaders/9.frag");
 
 let pico = null;
 kap.onLoad(() => {
-    kap.drawPolygon({
-        pts: [
-            vec2(0,0),
-            vec2(200, 0),
-            vec2(200, 400),
-            vec2(0, 400),
-            ],
-        colors: [BLACK, BLACK, BLACK, BLACK],
-        opacities: [1, 0, 0, 1],
-    });
    pico = kap.add([
     kap.sprite("pico"),
     kap.pos (800, 550),
