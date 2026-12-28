@@ -28,7 +28,7 @@ kap.onLoad(() => {
             vec2(0, 400),
             ],
         colors: [BLACK, BLACK, BLACK, BLACK],
-        opacities: [1, 0, 0, 1];
+        opacities: [1, 0, 0, 1],
     });
    pico = kap.add([
     kap.sprite("pico"),
