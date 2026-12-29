@@ -14,7 +14,7 @@ kap.loadSprite("pico", "pico.png");
 //kap.loadShaderURL("4", null, "shaders/4.frag");
 //kap.loadShaderURL("5", null, "shaders/5.frag");
 //kap.loadShaderURL("6", null, "shaders/6.frag");
-//kap.loadShaderURL("7", null, "shaders/7.frag");
+kap.loadShaderURL("7", null, "shaders/7.frag");
 kap.loadShaderURL("8", null, "shaders/8.frag");
 kap.loadShaderURL("9", null, "shaders/9.frag");
 
@@ -34,6 +34,9 @@ document.addEventListener("keydown", (e) => {
     }
     if (e.key === "r") {
         pico.unuse("shader");
+    }
+    if (e.key === "7") {
+       pico.use(kap.shader("7"));
     }
 });
 
