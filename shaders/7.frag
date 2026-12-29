@@ -13,3 +13,4 @@ vec4 frag(vec2 pos, vec2 uv, vec4 color, sampler2D tex) {
     vec3 colored = mix(pixel.rgb, shade, opacity);
     return vec4(colored, pixel.a);
 }
+// okay yeah i need a different blend type. search up how 2 do it later
