@@ -38,6 +38,9 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "7") {
        pico.use(kap.shader("7"));
     }
+    if (e.key === "6") {
+       pico.use(kap.shader("6"));
+    }
     if (e.key === "q") {
        kap.usePostEffect("7");
     }
